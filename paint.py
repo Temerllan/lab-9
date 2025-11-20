@@ -1,4 +1,4 @@
-mport pygame
+import pygame
 from pygame.locals import *
 
 pygame.init()
@@ -254,3 +254,4 @@ while running:
     FPS.tick(60)
 
 pygame.quit()
+
